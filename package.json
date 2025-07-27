@@ -6,10 +6,9 @@
     "url": "https://github.com/MansoorAnwari/next-js-dashboard.git"
   },
   "scripts": {
-    "build": "next build",
-    "dev": "next dev --turbopack",
-    "start": "next start"
-  
+    "build": "node init && next build",
+    "dev": "node init && next dev --turbopack",
+    "start": "node init && next start"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
